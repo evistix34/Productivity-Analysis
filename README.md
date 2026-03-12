@@ -1,3 +1,5 @@
+![Dashboard Preview](dashboard_preview.png)
+
 📌 Overview
 This Power BI dashboard tests everything we think we know about productivity. Using regression analysis on 18,083 observations from kaggle, the findings are surprisingly clear:
 
